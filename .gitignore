@@ -1,0 +1,8 @@
+*.erp
+*.zip
+*.zip.part*
+*.swoftyaddon
+*.kmtrec
+*.mipmaps
+game_files/
+work/

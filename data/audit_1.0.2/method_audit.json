@@ -1,0 +1,125 @@
+{
+ "ea": {
+  "tracks": 28,
+  "lines_per_corner": {
+   "1": 264,
+   "2": 48,
+   "3": 4,
+   "4": 1,
+   "6": 1
+  },
+  "gates_per_km": [
+   51.9,
+   63.2,
+   97.8
+  ],
+  "braking_modifiers": [
+   1.0,
+   1.0
+  ],
+  "curvature_modifiers": [
+   0.81,
+   1.5
+  ]
+ },
+ "tracks": {
+  "hockenheim": {
+   "brakes": {
+    "route_m": 4530,
+    "gates_per_km": 63.4,
+    "brake_lines": 15,
+    "brake_lines_per_km": 3.31,
+    "lines_per_corner": {
+     "1": 4,
+     "2": 4,
+     "3": 1
+    },
+    "braking_modifiers": [
+     1.0,
+     1.0
+    ],
+    "curvature_modifiers": [
+     0.89,
+     1.28
+    ]
+   },
+   "records": {
+    "records": 1188,
+    "shape_cv_p50": 0.0459,
+    "max_step_kmh": 59.8,
+    "max_step_at_sample": 165,
+    "max_step_records": 709,
+    "grip_corner_straight": {
+     "0.5": [
+      0.741,
+      0.965
+     ],
+     "0.6": [
+      0.798,
+      0.978
+     ],
+     "0.7": [
+      0.853,
+      0.987
+     ],
+     "0.8": [
+      0.905,
+      0.994
+     ],
+     "0.9": [
+      0.954,
+      0.998
+     ],
+     "1.0": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "slider": [
+    {
+     "difficulty": 0.28,
+     "slider_s": 80.172,
+     "record_s": 82.32,
+     "slider_over_record": 0.9739
+    },
+    {
+     "difficulty": 0.37,
+     "slider_s": 78.268,
+     "record_s": 80.34,
+     "slider_over_record": 0.9742
+    },
+    {
+     "difficulty": 0.48,
+     "slider_s": 75.9715,
+     "record_s": 78.2,
+     "slider_over_record": 0.9716
+    },
+    {
+     "difficulty": 0.625,
+     "slider_s": 74.4315,
+     "record_s": 76.61,
+     "slider_over_record": 0.9716
+    },
+    {
+     "difficulty": 0.78,
+     "slider_s": 72.733,
+     "record_s": 74.92,
+     "slider_over_record": 0.9709
+    },
+    {
+     "difficulty": 0.87,
+     "slider_s": 71.7935,
+     "record_s": 74.09,
+     "slider_over_record": 0.969
+    },
+    {
+     "difficulty": 1.0,
+     "slider_s": 71.2355,
+     "record_s": 73.57,
+     "slider_over_record": 0.9683
+    }
+   ]
+  }
+ }
+}

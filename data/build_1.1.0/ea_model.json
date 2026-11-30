@@ -1,0 +1,12 @@
+{
+ "replaced": {
+  "AIAcceleration": 38,
+  "AIBraking": 38,
+  "AICornering": 38,
+  "AICruising": 38,
+  "ERSBoost": 33,
+  "AIThrottle": 38,
+  "AIVPChar": 36
+ },
+ "kept_no_ea_source": []
+}

@@ -1,0 +1,31 @@
+{
+ "code": "hockenheim",
+ "name": "Hockenheimring",
+ "short_name": "Hockenheim",
+ "donor": {"code": "bahrain"},
+ "copy_slot": "zandvoort",
+ "layout": "hockenheim_gp",
+ "location": {"lat": 49.3278, "lon": 8.5656},
+ "menu": {
+  "nationality": "germany",
+  "strings": {
+   "title": "Germany",
+   "country_name": "Germany",
+   "circuit": "Hockenheimring",
+   "city_name": "Hockenheim",
+   "city_name_short": "Hockenheim",
+   "gp_long_name": "German Grand Prix",
+   "gp_short_name": "Germany",
+   "acronym_name": "DEU",
+   "gp_long_name_multiline": "German Grand Prix",
+   "gp_long_name_multiline_previous": "German Grand Prix"
+  },
+  "stats": {"corners": "17", "circuit_length": "4.574 km", "lap_record": "1:13.780", "lap_record_holder": "Kimi Räikkönen (2004)", "num_laps": "67"}
+ },
+ "colours": {
+  "kerb_red": [200, 16, 16],
+  "kerb_white": [235, 235, 232],
+  "kerb_blocks": ["kerb_red", "kerb_white"]
+ },
+ "flag": "Germany: three horizontal bands, black, red, gold, top to bottom"
+}

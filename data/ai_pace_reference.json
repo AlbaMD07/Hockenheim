@@ -1,0 +1,6 @@
+{
+ "what": "Hockenheim 1.1.0's AI pace records: Pajko 1.0.2's re-timed on EA's car model (tools/hockenheim/ea_model.py), KMT aicalib in three rounds (r0; r1 and r2 with EA's braking by difficulty, brkcurve r0 x r1) via Dubai's aicalib_dubai.py, 2026 team gaps from EA's (Brazil, Melbourne), laid out from the timing line (vpshift), 2025 and F2 at EA's package ratios (pkg_ratio_fix). ea_audit: overtake gain +18.8, pace +0.1%, braking within 5% at every step. Change only with a recorded reason.",
+ "mclaren_2026_top_lap_s": 64.869,
+ "mclaren_2026_median_lap_s": 75.366,
+ "tolerance_pct": 0.3
+}

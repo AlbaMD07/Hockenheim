@@ -1,0 +1,24 @@
+{
+ "total_mb": 1089.0,
+ "size_mb": {
+  "GfxSurfaceRes": 586.0,
+  "VPTimes": 181.9,
+  "GfxBufferRes": 144.4,
+  "AIBraking": 62.8,
+  "IBLSH": 35.1,
+  "AIAcceleration": 26.7,
+  "AIBrakeSettings": 9.4,
+  "AIVPChar": 7.5,
+  "ERSUseGran": 5.3,
+  "TRN~": 4.6,
+  "GfxMaterialRes": 3.7,
+  "CrowdPlacement": 3.6
+ },
+ "instances": 7944,
+ "duplicate_mb": 89.2,
+ "foreign": 0,
+ "foreign_unreferenced": [],
+ "leftovers": [],
+ "leftovers_referenced": [],
+ "fails": []
+}

@@ -1,0 +1,90 @@
+{
+ "ers": {
+  "MediumDeployFactor": 0.8,
+  "MediumDerateFactor": 0.3,
+  "HarvestTorqueFactor": 1.0,
+  "HotLapDeployFactor": 0.8,
+  "HotLapDerateFactor": 0.3,
+  "HarvestLimitQualifyingMGUK": 6000000,
+  "HarvestLimitMGUK": 6495000
+ },
+ "pajko_model": {
+  "harvest_uncapped_mj": 5.502,
+  "net_mj": 0.351,
+  "cap_use": 0.688,
+  "deploy_mj_per_km": 1.137
+ },
+ "net_zero_model": {
+  "net_mj": 0.01,
+  "cap_use": 1.0,
+  "deploy_mj_per_km": 1.32
+ },
+ "race_cap_model": {
+  "harvest_uncapped_mj": 5.987,
+  "net_mj": 0.01,
+  "cap_use": 0.922,
+  "deploy_mj_per_km": 1.32
+ },
+ "grid_top": [
+  [
+   0.065,
+   0.8,
+   0.3,
+   1.0,
+   6.0,
+   0.01,
+   1.0,
+   1.32
+  ],
+  [
+   0.076,
+   0.75,
+   0.2,
+   0.8,
+   5.6,
+   -0.01,
+   0.99,
+   1.23
+  ],
+  [
+   0.079,
+   0.75,
+   0.2,
+   0.9,
+   5.7,
+   0.11,
+   0.99,
+   1.23
+  ],
+  [
+   0.095,
+   0.75,
+   0.25,
+   0.8,
+   5.7,
+   0.12,
+   1.0,
+   1.23
+  ],
+  [
+   0.143,
+   0.75,
+   0.1,
+   1.0,
+   5.5,
+   -0.07,
+   1.0,
+   1.23
+  ],
+  [
+   0.157,
+   0.7,
+   0.1,
+   0.8,
+   5.3,
+   0.14,
+   1.0,
+   1.14
+  ]
+ ]
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "slow_m": 239,
+  "vmin": 258,
+  "vin": 305,
+  "red_rule": 186,
+  "user_onsets": [
+   178,
+   175,
+   199
+  ],
+  "red_minus_user": 7.7
+ },
+ {
+  "slow_m": 839,
+  "vmin": 106,
+  "vin": 305,
+  "red_rule": 729,
+  "user_onsets": [
+   709,
+   728,
+   717,
+   724
+  ],
+  "red_minus_user": 8.3
+ },
+ {
+  "slow_m": 2096,
+  "vmin": 69,
+  "vin": 305,
+  "red_rule": 1979,
+  "user_onsets": [
+   1957,
+   1987,
+   1983,
+   1974
+  ],
+  "red_minus_user": 0.1
+ },
+ {
+  "slow_m": 2826,
+  "vmin": 113,
+  "vin": 305,
+  "red_rule": 2716,
+  "user_onsets": [
+   2725,
+   2731,
+   2733,
+   2728
+  ],
+  "red_minus_user": -12.9
+ },
+ {
+  "slow_m": 3450,
+  "vmin": 238,
+  "vin": 302,
+  "red_rule": 3388,
+  "user_onsets": [],
+  "red_minus_user": null
+ },
+ {
+  "slow_m": 3789,
+  "vmin": 105,
+  "vin": 289,
+  "red_rule": 3688,
+  "user_onsets": [
+   3683,
+   3698,
+   3691,
+   3693
+  ],
+  "red_minus_user": -3.7
+ },
+ {
+  "slow_m": 4133,
+  "vmin": 152,
+  "vin": 252,
+  "red_rule": 4066,
+  "user_onsets": [
+   4070,
+   4142,
+   4071,
+   4118
+  ],
+  "red_minus_user": -28.7
+ }
+]

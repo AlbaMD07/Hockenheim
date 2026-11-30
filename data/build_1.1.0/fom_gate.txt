@@ -1,0 +1,2 @@
+FAIL f1_2026_vehicle_package: fom_car corner speed at most 0.98 of McLaren's (<= 1.01); braking onset fom - McLaren [0, 0, -25, 0, 0, 0, -5] m (within 15)
+PASS f1_2025_vehicle_package: fom_car corner speed at most 0.99 of McLaren's (<= 1.01); braking onset fom - McLaren [0, 5, 0, 0, -5, -5, -5] m (within 15)

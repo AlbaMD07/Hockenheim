@@ -1,0 +1,20 @@
+{
+ "f1_2026_vehicle_package": {
+  "records": 612,
+  "unmatched": 0,
+  "ea_ratio_median": 0.9922,
+  "ea_ratio_range": [
+   0.9816,
+   1.0313
+  ]
+ },
+ "f1_2025_vehicle_package": {
+  "records": 576,
+  "unmatched": 0,
+  "ea_ratio_median": 0.9915,
+  "ea_ratio_range": [
+   0.9817,
+   1.0139
+  ]
+ }
+}

@@ -124,3 +124,10 @@ Fixes 1-5 shipped. AI: EA's car model; overtake gain +18.8; pace +0.1%; braking 
 EA's band. Database: 67 / 22 / 27,38,0 laps, fuel by rule, ERS 6.495 / 6.0 MJ by the rules, override at T2. Open:
 the easiest-step AI level (WARN), records ÷ car braking 0.66 (WARN, as Aragón), My Team garage walls and the career on
 a new code (NEEDS USER).
+
+## 10. 1.1.1 (30 Nov 2026, `builds/1.1.1/NOTES.md`)
+
+The user's 1.1.0 race: the AI within 0-7 km/h of the user at every corner (1.0.2: 4-18) and +3 at the top (+11); AI ÷
+user 1.018. ERS refitted on the model calibrated with the user's laps (net −0.32 → +0.07 MJ a lap); the overtake
+markup moved to T2 with the handling values. Overtake mode on lap 1 is the game's global rule (NEEDS USER: a stock-track
+control).

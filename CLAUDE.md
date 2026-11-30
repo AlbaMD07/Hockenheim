@@ -23,7 +23,9 @@ copied from Dubai; `../Dubai-Autodrome/docs/REPORT_LESSONS.md`) with Kuwait Moto
   ranks the places as the user does; otherwise ask for a recording or offer an A/B. The user brakes at the start of
   red: their recordings measure where red is.
 - Database values by rule (`tools/hockenheim/db_hoc.py`), written to both the manifest overrides and the Swofty ops for
-  every data set. ERS: race harvest cap 1.42 MJ/km (the user's margin); qualifying at the net-zero rule's cap.
+  every data set. ERS: race harvest cap 1.42 MJ/km (the user's margin); deploy, derate, harvest torque and the
+  qualifying cap fitted to EA's stock pattern on the energy model **calibrated on the user's own Hockenheim laps**
+  (`ers_fit.py --user-rec`, lesson 7). The overtake point's markup triggers move with the manifest values (lesson 8).
 - Colours never desaturated; cars 1.5 m from the white lines; flags the right way round (Germany: black, red, gold,
   top to bottom); no mesh simplification.
 - Split zips over 400 MiB, with the manifest at the zip root; a sha256 for every file and for every build, recorded in

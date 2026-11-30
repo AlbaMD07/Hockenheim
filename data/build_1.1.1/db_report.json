@@ -1,0 +1,225 @@
+{
+ "laps": [
+  [
+   [
+    "f1",
+    "f1_2025"
+   ],
+   "64,64,64",
+   "67, 67, 67"
+  ],
+  [
+   [
+    "f1_2026"
+   ],
+   "64,64,64",
+   "67, 67, 67"
+  ],
+  [
+   [
+    "sprint_f1_2025"
+   ],
+   "21,64,64",
+   "22, 67, 67"
+  ],
+  [
+   [
+    "sprint_f1_2026"
+   ],
+   "21,64,64",
+   "22, 67, 67"
+  ],
+  [
+   [
+    "f2"
+   ],
+   "40,40,40",
+   "38, 27, 27"
+  ],
+  [
+   [
+    "f2_2024",
+    "f2_2025",
+    "f2_2026"
+   ],
+   "40,40,40",
+   "27,38,0"
+  ],
+  [
+   [
+    "f2_2025_sprint",
+    "f2_2026_sprint"
+   ],
+   "27,40,40",
+   "27,38,0"
+  ]
+ ],
+ "fuel": {
+  "ratio_vs_bahrain": 0.8287,
+  "models": {
+   "hotlap": {
+    "kuwait_full_s": 49.78,
+    "kuwait_lap_s": 73.31,
+    "bahrain_full_s": 60.44,
+    "bahrain_lap_s": 88.04,
+    "ratio": 0.826
+   },
+   "race": {
+    "kuwait_full_s": 45.66,
+    "kuwait_lap_s": 70.75,
+    "bahrain_full_s": 54.88,
+    "bahrain_lap_s": 85.27,
+    "ratio": 0.8313
+   }
+  },
+  "changes": [
+   [
+    "track",
+    "1.58",
+    "1.52"
+   ],
+   [
+    "f1,f1_2025",
+    1.55,
+    "1.52"
+   ],
+   [
+    "f1_2026",
+    1.06,
+    "1.09"
+   ],
+   [
+    "sprint_f1_2025",
+    1.55,
+    "1.52"
+   ],
+   [
+    "sprint_f1_2026",
+    1.06,
+    "1.09"
+   ],
+   [
+    "f2,f2_2024,f2_2025,f2_2026",
+    2.03,
+    "2.24"
+   ],
+   [
+    "f2_2025_sprint,f2_2026_sprint",
+    2.03,
+    "2.09"
+   ]
+  ],
+  "percent_50": {
+   "f1": "56.2",
+   "f2": "45.3",
+   "sprint_f1_2025": "21.0",
+   "f2_2024": "34.9",
+   "f2_2025_sprint": "34.9",
+   "f2_2025": "34.9",
+   "f1_2026": "42.1",
+   "sprint_f1_2026": "15.4",
+   "f2_2026_sprint": "34.9",
+   "f2_2026": "34.9"
+  }
+ },
+ "ers": {
+  "before": {
+   "MediumDeployFactor": 0.7,
+   "MediumDerateFactor": 0.1,
+   "HarvestTorqueFactor": null,
+   "HotLapDeployFactor": 0.7,
+   "HotLapDerateFactor": 0.1,
+   "HarvestLimitQualifyingMGUK": 7500000,
+   "HarvestLimitMGUK": 8000000,
+   "OverrideDetectionLapProgress": 0.915,
+   "OverrideActivationLapProgress": 0.943
+  },
+  "after": {
+   "MediumDeployFactor": 0.75,
+   "MediumDerateFactor": 0.2,
+   "HarvestTorqueFactor": 0.8,
+   "HotLapDeployFactor": 0.75,
+   "HotLapDerateFactor": 0.2,
+   "HarvestLimitQualifyingMGUK": 6400000,
+   "HarvestLimitMGUK": 6495000,
+   "OverrideDetectionLapProgress": 0.1843,
+   "OverrideActivationLapProgress": 0.2077
+  }
+ },
+ "track_row": {
+  "fuel_burn_per_lap": "1.52",
+  "ai_track_difficulties.f1_2023_story_vehicle_package.difficulty_ratio": "0.29,0.395,0.52,0.645,0.805,0.895,1,1,1,1",
+  "ai_track_difficulties.f1_2023_story_vehicle_package.time": "81.2632,79.5466,77.7832,76.3929,74.8760,74.2186,73.6949,73.3848,73.0421,72.6489",
+  "ai_track_difficulties.f1_2023_story_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.987469,0.969925,0.954887",
+  "ai_track_difficulties.f1_2023_vehicle_package.difficulty_ratio": "0.335,0.43,0.555,0.695,0.825,0.9,1,1,1,1",
+  "ai_track_difficulties.f1_2023_vehicle_package.time": "80.1271,78.5024,76.7939,75.3582,73.9077,73.2188,72.7089,72.2365,71.8215,71.4086",
+  "ai_track_difficulties.f1_2023_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.977387,0.957286,0.942211",
+  "ai_track_difficulties.f1_2024_equal_performance_vehicle_package.difficulty_ratio": "0.195,0.3,0.415,0.55,0.74,0.855,1,1,1,1",
+  "ai_track_difficulties.f1_2024_equal_performance_vehicle_package.time": "80.0482,78.3934,76.7297,75.2580,73.8676,73.1292,72.6412,72.2261,71.7733,71.3178",
+  "ai_track_difficulties.f1_2024_equal_performance_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.98263,0.962779,0.942928",
+  "ai_track_difficulties.f1_2024_story_vehicle_package.difficulty_ratio": "0.54,0.62,0.69,0.78,0.89,0.95,1,1,1,1",
+  "ai_track_difficulties.f1_2024_story_vehicle_package.time": "84.0323,82.3519,80.4879,79.0811,77.5655,76.7515,76.2610,75.7980,75.3873,74.8738",
+  "ai_track_difficulties.f1_2024_story_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.980583,0.956311,0.929612",
+  "ai_track_difficulties.f1_2024_vehicle_package.difficulty_ratio": "0.195,0.3,0.415,0.55,0.74,0.855,1,1,1,1",
+  "ai_track_difficulties.f1_2024_vehicle_package.time": "80.0482,78.3934,76.7297,75.2580,73.8676,73.1292,72.6412,72.2261,71.7733,71.3178",
+  "ai_track_difficulties.f1_2024_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.98263,0.962779,0.942928",
+  "ai_track_difficulties.f1_2024_world_vehicle_package.difficulty_ratio": "0.215,0.32,0.435,0.585,0.74,0.86,1,1,1,1",
+  "ai_track_difficulties.f1_2024_world_vehicle_package.time": "81.4432,79.7935,78.0921,76.6214,75.2331,74.4237,73.9522,73.4812,73.0654,72.6022",
+  "ai_track_difficulties.f1_2024_world_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.982843,0.965686,0.946078",
+  "ai_track_difficulties.f1_2025_equal_performance_vehicle_package.difficulty_ratio": "0.335,0.43,0.555,0.695,0.825,0.9,1,1,1,1",
+  "ai_track_difficulties.f1_2025_equal_performance_vehicle_package.time": "80.1271,78.5024,76.7939,75.3582,73.9077,73.2188,72.7089,72.2365,71.8215,71.4086",
+  "ai_track_difficulties.f1_2025_equal_performance_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.977387,0.957286,0.942211",
+  "ai_track_difficulties.f1_2025_story_vehicle_package.difficulty_ratio": "0.54,0.62,0.69,0.78,0.89,0.95,1,1,1,1",
+  "ai_track_difficulties.f1_2025_story_vehicle_package.time": "84.0323,82.3519,80.4879,79.0811,77.5655,76.7515,76.2610,75.7980,75.3873,74.8738",
+  "ai_track_difficulties.f1_2025_story_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.980583,0.956311,0.929612",
+  "ai_track_difficulties.f1_2025_vehicle_package.difficulty_ratio": "0.375,0.465,0.61,0.7,0.825,0.9,1,1,1,1",
+  "ai_track_difficulties.f1_2025_vehicle_package.time": "81.9540,80.1147,78.4725,76.9896,75.4768,74.7781,74.3167,73.8618,73.4168,72.9741",
+  "ai_track_difficulties.f1_2025_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.977556,0.955112,0.930175",
+  "ai_track_difficulties.f1_2025_world_vehicle_package.difficulty_ratio": "0.375,0.465,0.61,0.7,0.825,0.9,1,1,1,1",
+  "ai_track_difficulties.f1_2025_world_vehicle_package.time": "83.1072,81.0081,78.8075,77.1456,75.4758,74.5862,74.0554,73.6093,73.1648,72.7222",
+  "ai_track_difficulties.f1_2025_world_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.978155,0.953883,0.932039",
+  "ai_track_difficulties.f1_2026_equal_performance_vehicle_package.difficulty_ratio": "0.335,0.43,0.555,0.695,0.825,0.9,1,1,1,1",
+  "ai_track_difficulties.f1_2026_equal_performance_vehicle_package.time": "80.1271,78.5024,76.7939,75.3582,73.9077,73.2188,72.7089,72.2365,71.8215,71.4086",
+  "ai_track_difficulties.f1_2026_equal_performance_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.977387,0.957286,0.942211",
+  "ai_track_difficulties.f1_2026_vehicle_package.difficulty_ratio": "0.28,0.37,0.48,0.625,0.78,0.87,1,1,1,1",
+  "ai_track_difficulties.f1_2026_vehicle_package.time": "83.0924,81.0960,79.0337,77.3299,75.6129,74.7332,74.1906,73.7367,73.2880,72.8584",
+  "ai_track_difficulties.f1_2026_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.974093,0.950777,0.927461",
+  "ai_track_difficulties.f2_2022_story_vehicle_package.difficulty_ratio": "0.29,0.395,0.52,0.645,0.805,0.895,1,1,1,1",
+  "ai_track_difficulties.f2_2022_story_vehicle_package.time": "81.2632,79.5466,77.7832,76.3929,74.8760,74.2186,73.6949,73.3848,73.0421,72.6489",
+  "ai_track_difficulties.f2_2022_story_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.987469,0.969925,0.954887",
+  "ai_track_difficulties.f2_2022_vehicle_package.difficulty_ratio": "0.4,0.5,0.625,0.74,0.855,0.925,1,1,1,1",
+  "ai_track_difficulties.f2_2022_vehicle_package.time": "92.3268,90.4681,88.4093,86.7445,85.2132,84.3782,83.7829,83.3558,82.9755,82.5769",
+  "ai_track_difficulties.f2_2022_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.984733,0.969466,0.951654",
+  "ai_track_difficulties.f2_2023_vehicle_package.difficulty_ratio": "0.205,0.32,0.465,0.61,0.775,0.88,1,1,1,1",
+  "ai_track_difficulties.f2_2023_vehicle_package.time": "92.5945,90.5866,88.6732,87.0711,85.3421,84.5662,84.0008,83.5106,83.0023,82.5010",
+  "ai_track_difficulties.f2_2023_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.981579,0.960526,0.939474",
+  "ai_track_difficulties.f2_2024_vehicle_package.difficulty_ratio": "0.34,0.43,0.56,0.66,0.81,0.89,1,1,1,1",
+  "ai_track_difficulties.f2_2024_vehicle_package.time": "90.9778,89.0028,87.1030,85.4881,83.9530,83.0585,82.5667,82.0714,81.5723,81.0743",
+  "ai_track_difficulties.f2_2024_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.97449,0.946429,0.918367",
+  "ai_track_difficulties.f2_2025_vehicle_package.difficulty_ratio": "0.34,0.43,0.56,0.66,0.81,0.89,1,1,1,1",
+  "ai_track_difficulties.f2_2025_vehicle_package.time": "90.9861,89.0353,87.0872,85.4650,83.9001,83.0286,82.5296,82.0346,81.5579,81.0514",
+  "ai_track_difficulties.f2_2025_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.971939,0.94898,0.918367",
+  "ai_track_difficulties.f2_2026_vehicle_package.difficulty_ratio": "0.34,0.43,0.56,0.66,0.81,0.89,1,1,1,1",
+  "ai_track_difficulties.f2_2026_vehicle_package.time": "90.9861,89.0353,87.0872,85.4650,83.9001,83.0286,82.5296,82.0346,81.5579,81.0514",
+  "ai_track_difficulties.f2_2026_vehicle_package.mass_ratio": "1,1,1,1,1,1,1,0.971939,0.94898,0.918367",
+  "lb_min_time": "70.381",
+  "ai_track_difficulties.f1_2023_pro_vehicle_package.time": "120.0",
+  "ai_track_difficulties.f1_2024_beta_vehicle_package.time": "120.0",
+  "ai_track_difficulties.f1_classic_vehicle_package.time": "120.0",
+  "ai_track_difficulties.f1_safetycar_package.time": "120.0"
+ },
+ "inherited_not_set": [
+  [
+   "f1_2025",
+   "TrackGeneralData_0.fuel_burn_per_lap"
+  ],
+  [
+   "f1_2025",
+   "TrackGeneralData_0.number_of_laps"
+  ]
+ ],
+ "ops": {
+  "kept": 76,
+  "written": 219
+ }
+}

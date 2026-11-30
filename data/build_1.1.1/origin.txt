@@ -1,0 +1,1 @@
+final        O  67.0 m | r gate0: median  -69, IQR  10 | a line+route: median   -5, IQR   5 | b line+spline: median   -5, IQR   9

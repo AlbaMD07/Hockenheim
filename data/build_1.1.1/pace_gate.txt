@@ -1,0 +1,2 @@
+PASS pace gate: top-step lap 64.87 s (-0.00%), median 75.37 s (+0.00%) against the calibrated 64.869 / 75.366 (+-0.3%)
+PASS spike gate: largest one-sample speed step 15.1 km/h (limit 40)

@@ -1,0 +1,194 @@
+{
+ "ers": {
+  "MediumDeployFactor": 0.85,
+  "MediumDerateFactor": 0.25,
+  "HarvestTorqueFactor": 0.8,
+  "HotLapDeployFactor": 0.85,
+  "HotLapDerateFactor": 0.25,
+  "HarvestLimitQualifyingMGUK": 6400000,
+  "HarvestLimitMGUK": 6495000
+ },
+ "calibration": {
+  "K_HARVEST": 1.1389,
+  "K_DEPLOY": 1.0
+ },
+ "v1_1_0_calibrated": {
+  "harvest": 6.82,
+  "deploy": 5.98,
+  "net_capped": 0.52,
+  "cap_use": 1.05
+ },
+ "chosen": {
+  "st": {
+   "MediumDeployFactor": 0.85,
+   "MediumDerateFactor": 0.25,
+   "HarvestTorqueFactor": 0.8
+  },
+  "harvest_cal": 6.42,
+  "deploy_cal": 6.4,
+  "net_cal": 0.018,
+  "cap_use": 0.988,
+  "dep_km": 1.413,
+  "clip": 0.273,
+  "score": [
+   0,
+   0.03,
+   0.14,
+   0.3
+  ]
+ },
+ "top": [
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.25,
+    "HarvestTorqueFactor": 0.8
+   },
+   "harvest_cal": 6.42,
+   "deploy_cal": 6.4,
+   "net_cal": 0.018,
+   "cap_use": 0.988,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.03,
+    0.14,
+    0.3
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.2,
+    "HarvestTorqueFactor": 0.9
+   },
+   "harvest_cal": 6.41,
+   "deploy_cal": 6.4,
+   "net_cal": 0.011,
+   "cap_use": 0.987,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.04,
+    0.14,
+    0.25
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.8,
+    "MediumDerateFactor": 0.05,
+    "HarvestTorqueFactor": 1.0
+   },
+   "harvest_cal": 6.08,
+   "deploy_cal": 5.98,
+   "net_cal": 0.099,
+   "cap_use": 0.936,
+   "dep_km": 1.32,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.05,
+    0.05,
+    0.25
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.3,
+    "HarvestTorqueFactor": 1.0
+   },
+   "harvest_cal": 6.78,
+   "deploy_cal": 6.4,
+   "net_cal": 0.096,
+   "cap_use": 1.045,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.05,
+    0.14,
+    0.05
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.25,
+    "HarvestTorqueFactor": 1.0
+   },
+   "harvest_cal": 6.66,
+   "deploy_cal": 6.4,
+   "net_cal": 0.096,
+   "cap_use": 1.025,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.05,
+    0.14,
+    0.1
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.2,
+    "HarvestTorqueFactor": 1.0
+   },
+   "harvest_cal": 6.52,
+   "deploy_cal": 6.4,
+   "net_cal": 0.096,
+   "cap_use": 1.004,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.05,
+    0.14,
+    0.15
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.3,
+    "HarvestTorqueFactor": 0.9
+   },
+   "harvest_cal": 6.67,
+   "deploy_cal": 6.4,
+   "net_cal": 0.096,
+   "cap_use": 1.028,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.05,
+    0.14,
+    0.15
+   ]
+  },
+  {
+   "st": {
+    "MediumDeployFactor": 0.85,
+    "MediumDerateFactor": 0.25,
+    "HarvestTorqueFactor": 0.9
+   },
+   "harvest_cal": 6.55,
+   "deploy_cal": 6.4,
+   "net_cal": 0.096,
+   "cap_use": 1.008,
+   "dep_km": 1.413,
+   "clip": 0.273,
+   "score": [
+    0,
+    0.05,
+    0.14,
+    0.2
+   ]
+  }
+ ]
+}

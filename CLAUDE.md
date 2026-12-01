@@ -22,10 +22,13 @@ copied from Dubai; `../Dubai-Autodrome/docs/REPORT_LESSONS.md`) with Kuwait Moto
 - Don't ship a fix for a felt problem until a measurement differs from stock, predicts the symptom's direction and
   ranks the places as the user does; otherwise ask for a recording or offer an A/B. The user brakes at the start of
   red: their recordings measure where red is.
+- **When lessons on the same topic conflict across repos (KMT, Dubai, MotorLand, this one), the most recent wins**
+  (the user, 1 Dec 2026), unless EA's own data contradicts it: EA's data wins over any written lesson.
 - Database values by rule (`tools/hockenheim/db_hoc.py`), written to both the manifest overrides and the Swofty ops for
-  every data set. ERS: race harvest cap 1.42 MJ/km (the user's margin); deploy, derate, harvest torque and the
-  qualifying cap fitted to EA's stock pattern on the energy model **calibrated on the user's own Hockenheim laps**
-  (`ers_fit.py --user-rec`, lesson 7). The overtake point's markup triggers move with the manifest values (lesson 8).
+  every data set. ERS: race harvest cap 1.42 MJ/km (the user's margin); deploy, derate and harvest torque from EA's own
+  settings of the nearest stock tracks by energy (`ers_neighbours.py`, lesson 9; 1.1.1's calibrated fit failed its
+  prediction). The overtake point is at the last corner onto the main straight, as EA's (lesson 10), and its markup
+  triggers move with the manifest values (lesson 8).
 - Colours never desaturated; cars 1.5 m from the white lines; flags the right way round (Germany: black, red, gold,
   top to bottom); no mesh simplification.
 - Split zips over 400 MiB, with the manifest at the zip root; a sha256 for every file and for every build, recorded in

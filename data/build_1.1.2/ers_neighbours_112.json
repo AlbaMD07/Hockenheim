@@ -1,0 +1,50 @@
+{
+ "ers": {
+  "MediumDeployFactor": 0.75,
+  "MediumDerateFactor": 0.25,
+  "HarvestTorqueFactor": 0.85,
+  "HotLapDeployFactor": 0.75,
+  "HotLapDerateFactor": 0.25,
+  "HarvestLimitMGUK": 6495000,
+  "HarvestLimitQualifyingMGUK": 6400000
+ },
+ "nearest": {
+  "austria": {
+   "distance": 0.92,
+   "weight": 0.437,
+   "ea": {
+    "MediumDeployFactor": 0.7,
+    "MediumDerateFactor": 0.3,
+    "HarvestTorqueFactor": 0.8,
+    "HarvestLimitMGUK": 5500000.0
+   }
+  },
+  "mexico": {
+   "distance": 1.42,
+   "weight": 0.283,
+   "ea": {
+    "MediumDeployFactor": 0.8,
+    "MediumDerateFactor": 0.25,
+    "HarvestTorqueFactor": 0.8,
+    "HarvestLimitMGUK": 6600000.0
+   }
+  },
+  "abu_dhabi": {
+   "distance": 1.44,
+   "weight": 0.279,
+   "ea": {
+    "MediumDeployFactor": 0.8,
+    "MediumDerateFactor": 0.2,
+    "HarvestTorqueFactor": 0.95,
+    "HarvestLimitMGUK": 7000000.0
+   }
+  }
+ },
+ "hockenheim_features": {
+  "clip": 0.273,
+  "above_270": 0.305,
+  "brake": 0.214,
+  "harvest_per_km": 1.188,
+  "deploy_per_km": 1.32
+ }
+}

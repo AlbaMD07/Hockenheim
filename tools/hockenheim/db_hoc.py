@@ -10,8 +10,10 @@ for every data set in its manifest group (1.0.2's ops left f1_2025 without fuel 
             (0.829), race fuel scaled to these laps.
   ERS       race harvest cap 1.42 MJ/km (the user's margin) x 4.574 km = 6.495 MJ (1.0.2: 8.0 MJ = 1.75 MJ/km);
             qualifying, deploy, derate and harvest torque by the net-zero rule (--ers: ers_hoc.py on the re-timed records).
-  override  EA's rule (KMT LESSONS_COMMUNITY_TRACKS): detection 3 m before the apex of the slow corner onto the longest
-            straight (T2, onto the Parabolika), activation 107 m after it (1.0.2: the Suedkurve onto the main straight).
+  override  detection 3 m before the apex of the last corner onto the main straight, activation 107 m after it: EA's own
+            points are all at the end of the lap (Bahrain 0.905, Losail 0.917, Silverstone 0.942 although its longest
+            straight is mid-lap), so the written rule's "longest straight" held only where the two coincide (lesson 10).
+            1.1.0-1.1.1 used T2 onto the Parabolika; 1.1.2 the Suedkurve (--apex-m 4142).
   slider    ai_track_difficulties.* from the package's own records, EA's way (Dubai slider.py), --slider <json>.
 
     python db_hoc.py <addon dir: manifest.json, assets/track.json> <package erp> <out dir> <report json>
@@ -90,7 +92,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("addon"); ap.add_argument("erp"); ap.add_argument("out"); ap.add_argument("report")
     ap.add_argument("--ers", required=True, help="ers_hoc.py output: the net-zero rule's factors and caps")
-    ap.add_argument("--t2-apex-m", type=float, required=True)
+    ap.add_argument("--apex-m", "--t2-apex-m", dest="apex_m", type=float, required=True,
+                    help="lap metres of the apex the overtake point is set from (1.1.2: the Suedkurve, 4142)")
     ap.add_argument("--lap-dist-m", type=float, default=4573.0)
     ap.add_argument("--slider")
     ap.add_argument("--stockdb", required=True, help="KMT sepang/dbdump.py on the user's database: the copy slot's rows")
@@ -124,7 +127,7 @@ def main(argv=None):
     # ERS and the override point
     ers = json.loads(Path(a.ers).read_text())["ers"]
     assert ers["HarvestLimitMGUK"] == int(round(RACE_MJ_PER_KM * LAP_M / 1000 * 1e6, -3))
-    det = (a.t2_apex_m - 3.0) / a.lap_dist_m; actv = (a.t2_apex_m - 3.0 + 107.0) / a.lap_dist_m
+    det = (a.apex_m - 3.0) / a.lap_dist_m; actv = (a.apex_m - 3.0 + 107.0) / a.lap_dist_m
     keys = list(ers) + ["OverrideDetectionLapProgress", "OverrideActivationLapProgress"]
     rep["ers"] = {"before": {k_: m["ers"].get(k_) for k_ in keys}}
     m["ers"].update(ers, OverrideDetectionLapProgress=round(det, 4), OverrideActivationLapProgress=round(actv, 4))

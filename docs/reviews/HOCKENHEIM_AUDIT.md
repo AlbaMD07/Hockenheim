@@ -131,3 +131,10 @@ The user's 1.1.0 race: the AI within 0-7 km/h of the user at every corner (1.0.2
 user 1.018. ERS refitted on the model calibrated with the user's laps (net −0.32 → +0.07 MJ a lap); the overtake
 markup moved to T2 with the handling values. Overtake mode on lap 1 is the game's global rule (NEEDS USER: a stock-track
 control).
+
+## 11. 1.1.2 (1 Dec 2026, `builds/1.1.2/NOTES.md`)
+
+The user's 1.1.1 race at 60: the AI 3.9% slower over a lap but 9 km/h faster on the Parabolika, where 1.1.0's overtake
+point (T2) gave it overtake mode on a full battery. The point goes back to the end of the lap (EA's pattern; lesson 10);
+ERS from EA's nearest tracks (lesson 9). Lap-1 overtake mode is independent of the track's point (NEEDS USER: a stock
+race start).

@@ -6,3 +6,5 @@
 *.mipmaps
 game_files/
 work/
+third_party_private/
+*.swoftyaddon.part*

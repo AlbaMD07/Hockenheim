@@ -35,3 +35,5 @@ copied from Dubai; `../Dubai-Autodrome/docs/REPORT_LESSONS.md`) with Kuwait Moto
   the repo; always give the Windows `copy /b` and `certutil` commands. The user keeps the base (Pajko's 1.0.2 zip).
 - **Every lesson learned is documented** in `docs/LESSONS.md`, in the same commit as its fix.
 - No model identifiers in commits.
+
+- **The fleet playbook and gates (9 Dec 2026).** At the start of a session read `../Dubai-Autodrome/docs/PLAYBOOK.md` §0–§3 and §6 (§0: working on a budget; §7: the rulings where lessons conflict; §8.3: symptom → first suspect). Before every zip run `../Dubai-Autodrome/tools/gates/trackgates.py` with this track's config (`tools/gates/README.md` there; copy `configs/watkins_glen.json`). Both are on Dubai-Autodrome's branch `claude/epic-mccarthy-q4tedp` until merged.
